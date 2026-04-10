@@ -1,0 +1,6 @@
+# Secret files
+client_secret.json
+token.json
+
+# macOS
+.DS_Store
